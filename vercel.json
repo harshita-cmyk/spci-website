@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/our-team", "destination": "/index.html" },
+    { "source": "/joinus", "destination": "/index.html" },
+    { "source": "/event", "destination": "/index.html" },
+    { "source": "/volunteer", "destination": "/index.html" },
+    { "source": "/shadowing", "destination": "/index.html" }
+  ]
+}
